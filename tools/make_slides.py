@@ -919,7 +919,7 @@ class Deck:
             d = min(64, w - 28)
             badge(s, ic, x + (w - d) / 2, 172, d, "FFFFFF" if lab else ACCENT, DARK if lab else "FFFFFF")
             txt(s, x + 10, 256, w - 20, 40, no or "实验", 28 if w > 120 else 22, col_n, True, align="c")
-            if w < 160 and "：" in name and len(name) > 6:   # 窄格子只放冒号前的短名，避免一字一行
+            if w < 200 and "：" in name and len(name) > 6:   # 窄格子只放冒号前的短名，避免一字一行
                 name = name.split("：")[0]
             size = fit_px([name], w - 20, 130, 21, 14)
             txt(s, x + 10, 304, w - 20, 130, name, size, col_t, True, align="c")
