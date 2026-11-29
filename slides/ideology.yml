@@ -1,0 +1,53 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: H1
+  title: 练习题全对，一考试就砸了？
+  tool: 反思自己的思考
+  duration: '4:08'
+  summary: 练习题全对、考试却砸了，从过拟合反思自己学习时的“死记硬背”。
+  chapter: 4
+  section: '4.2'
+  section_title: 过拟合与欠拟合：读懂训练曲线
+  video: assets/video/h1.mp4
+  cover: images/ideology/h1.jpg
+- id: H2
+  title: 准确率 60%，算好还是算差？
+  tool: 基线对照
+  duration: '4:01'
+  summary: 同样 60% 的准确率，评价却完全不同：先看基线是多少。
+  chapter: 5
+  section: '5.5'
+  section_title: 用 PyTorch 搭一个 CNN
+  video: assets/video/h2.mp4
+  cover: images/ideology/h2.jpg
+- id: H3
+  title: 涨了 0.6 个点，是真的涨了吗？
+  tool: 改一处，记一笔
+  duration: '4:33'
+  summary: 什么都不改再跑一遍也会涨 0.6 个点，看清随机波动再下结论。
+  chapter: 7
+  section: '7.2'
+  section_title: 一个图像分类项目的完整流程
+  video: assets/video/h3.mp4
+  cover: images/ideology/h3.jpg
+- id: H4
+  title: 最准的那个模型，就是该选的那个吗？
+  tool: 权衡表
+  duration: '4:07'
+  summary: 最准的方案不一定该选，用权衡表比较准确率、成本、速度和隐私。
+  chapter: 8
+  section: '8.2'
+  section_title: 案例实战：外卖评论情感分类
+  video: assets/video/h4.mp4
+  cover: images/ideology/h4.jpg
+- id: H5
+  title: 图变好看了，是哪一个词起的作用？
+  tool: 改一处，记一笔
+  duration: '4:05'
+  summary: 一口气改五处提示词，说不清是哪个起了作用：改一处，记一笔。
+  chapter: 9
+  section: '9.1'
+  section_title: 判别与生成：认得出和画得出
+  video: assets/video/h5.mp4
+  cover: images/ideology/h5.jpg
