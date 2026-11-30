@@ -100,6 +100,22 @@ model.load_state_dict(saved["state_dict"])                # 先搭好同样结�
 
 `weights_only=True` 表示只读取数字和文字，不执行文件里可能藏着的代码。从网上下载别人的模型文件时，一定要这样读取，这是基本的安全习惯。
 
+??? microvideo "思维工具微课｜涨了 0.6 个点，是真的涨了吗？　4 分 33 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h3.jpg">
+      <source src="../../assets/video/h3.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：改一处，记一笔。** 什么时候用：改完以后，结果变好了一点。怎么用：先量晃动，固定种子，一次一处。局限：多跑几次，要多花时间。
+
+    **看完选两件做：**
+
+    - 玩一玩：同一份代码跑三次，记下最高和最低。
+    - 审一审 AI：问它涨了 0.5 个点算不算提高，看它问不问波动。
+    - 想一想自己：你认定“有效”的哪件事，可能只是波动。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 7.3 迁移学习：借用别人训练好的模型 { #73 }
 
 ### 7.3.1 为什么能“借” { #731 }

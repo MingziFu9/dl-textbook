@@ -11,6 +11,22 @@
     对应证书：人工智能训练师（三级）、人工智能数据处理工程师（高级）、Python 技术应用工程师（高级）、人工智能应用工程师（高级）
 <!-- course:end -->
 
+<!-- showcase:start -->
+## 先玩一玩
+
+<p class="sc-tagline">从一个神经元到 Transformer，把深度学习拆开看</p>
+
+<div class="showcase" aria-label="精选交互动画">
+<ol class="sc-list">
+<li data-sim="sims/nn-playground/main.html" data-video="assets/showcase/nn-playground" data-title="网络游乐场" data-play="点“连续训练”，边界一轮轮变弯。"><img src="assets/showcase/nn-playground.jpg" alt="网络游乐场截图" loading="lazy"><p class="sc-hook">加几个神经元，看网络把两圈点分开</p><p><b>网络游乐场</b>　点“连续训练”，边界一轮轮变弯。</p><p><a href="sims/nn-playground/main.html">打开动画</a>　<a class="sc-chap" href="chapters/01-neuron/" title="第 1 章 初识神经网络：从一个神经元说起">去读第1章 →</a></p></li>
+<li data-sim="sims/gradient-descent/main.html" data-video="assets/showcase/gradient-descent" data-title="梯度下降下山" data-play="在等高线上看每一步走向哪里。"><img src="assets/showcase/gradient-descent.jpg" alt="梯度下降下山截图" loading="lazy"><p class="sc-hook">蒙着眼睛下山：学习率大了会怎样？</p><p><b>梯度下降下山</b>　在等高线上看每一步走向哪里。</p><p><a href="sims/gradient-descent/main.html">打开动画</a>　<a class="sc-chap" href="chapters/02-training/" title="第 2 章 训练的本质：损失函数与梯度下降">去读第2章 →</a></p></li>
+<li data-sim="sims/backprop-flow/main.html" data-video="assets/showcase/backprop-flow" data-title="误差往回传" data-play="前向、反向、更新，三个按钮走完一轮。"><img src="assets/showcase/backprop-flow.jpg" alt="误差往回传截图" loading="lazy"><p class="sc-hook">看误差怎样从输出一步步传回每个参数</p><p><b>误差往回传</b>　前向、反向、更新，三个按钮走完一轮。</p><p><a href="sims/backprop-flow/main.html">打开动画</a>　<a class="sc-chap" href="chapters/03-backprop/" title="第 3 章 反向传播：误差怎么往回传">去读第3章 →</a></p></li>
+<li data-sim="sims/conv-calculator/main.html" data-video="assets/showcase/conv-calculator" data-title="卷积计算器" data-play="每一步的算式都写出来。"><img src="assets/showcase/conv-calculator.jpg" alt="卷积计算器截图" loading="lazy"><p class="sc-hook">一格一格滑动，卷积就是乘一乘、加一加</p><p><b>卷积计算器</b>　每一步的算式都写出来。</p><p><a href="sims/conv-calculator/main.html">打开动画</a>　<a class="sc-chap" href="chapters/05-cnn/" title="第 5 章 卷积神经网络：为图像而生">去读第5章 →</a></p></li>
+<li data-sim="sims/rnn-lstm/main.html" data-video="assets/showcase/rnn-lstm" data-title="RNN 与 LSTM 逐步展开" data-play="简单 RNN 和 LSTM 的记忆对比。"><img src="assets/showcase/rnn-lstm.jpg" alt="RNN 与 LSTM 逐步展开截图" loading="lazy"><p class="sc-hook">读到句尾，网络还记得开头的“中奖”吗？</p><p><b>RNN 与 LSTM 逐步展开</b>　简单 RNN 和 LSTM 的记忆对比。</p><p><a href="sims/rnn-lstm/main.html">打开动画</a>　<a class="sc-chap" href="chapters/06-sequence/" title="第 6 章 序列模型：从 RNN 到 Transformer">去读第6章 →</a></p></li>
+</ol>
+</div>
+<!-- showcase:end -->
+
 ## 这本书讲什么
 
 手机相册自动认出家人，外卖平台把差评挑出来，AI 一句话画出一幅图，扫地机器人自己学会绕开桌腿……这些产品背后，几乎都是多层神经网络，也就是“深度学习”。这门课带你弄明白：一个神经网络是怎样搭起来的，它为什么能“越训练越好”，以及怎样用它做出一个能用的小项目。

@@ -65,3 +65,55 @@ lesson_plan:
   online_ratio: 0.5                   # 线上学时占比（开放大学以线上为主，按实际改）
   teacher: "李春红"                         # 授课教师，留空则教案上留出填写位置
   school: ""                          # 学校名称，留空则不显示
+
+# 首页“先玩一玩”轮播：按轮播顺序写，第 1 个放画面最震撼的。sim 是 docs/sims/ 下的目录名，hook 是一句问句，play 是一句玩法；
+# steps 是录短视频时自动做的操作（写法见 编写规范.md“首页轮播”）。改完运行 python tools/showcase.py record 重录视频。
+showcase_tagline: "从一个神经元到 Transformer，把深度学习拆开看"
+showcase:
+  - sim: nn-playground
+    hook: "加几个神经元，看网络把两圈点分开"
+    play: "点“连续训练”，边界一轮轮变弯。"
+    steps:
+      - ["click", "▶ 连续训练", {"hold": 4}]
+      - ["poster"]
+      - ["select", "#ds", "两个月牙", {"hold": 0.4}]
+      - ["click", "重新开始", {"hold": 0.3}]
+      - ["hold", 3]
+  - sim: gradient-descent
+    hook: "蒙着眼睛下山：学习率大了会怎样？"
+    play: "在等高线上看每一步走向哪里。"
+    steps:
+      - ["click", "连走 20 步", {"hold": 1.2}]
+      - ["click", "回到起点", {"hold": 0.5}]
+      - ["slide", "#lr", 6, {"hold": 0.4}]
+      - ["click", "连走 20 步", {"hold": 1.4}]
+      - ["poster"]
+      - ["click", "不标准化（原始平方米）", {"hold": 0.6}]
+      - ["click", "连走 200 步", {"hold": 1.4}]
+  - sim: backprop-flow
+    hook: "看误差怎样从输出一步步传回每个参数"
+    play: "前向、反向、更新，三个按钮走完一轮。"
+    steps:
+      - ["click", "① 前向", {"hold": 0.9}]
+      - ["click", "② 反向", {"hold": 0.9}]
+      - ["click", "③ 更新一步", {"hold": 0.9}]
+      - ["click", "自动走 10 步", {"hold": 3}]
+      - ["poster"]
+  - sim: conv-calculator
+    hook: "一格一格滑动，卷积就是乘一乘、加一加"
+    play: "每一步的算式都写出来。"
+    steps:
+      - ["click", "下一个位置 ▶", {"n": 5, "gap": 0.5, "hold": 0.8}]
+      - ["click", "全部算完", {"hold": 1.2}]
+      - ["poster"]
+      - ["click", "2×2 最大池化", {"hold": 1.2}]
+  - sim: rnn-lstm
+    hook: "读到句尾，网络还记得开头的“中奖”吗？"
+    play: "简单 RNN 和 LSTM 的记忆对比。"
+    vw: 900
+    steps:
+      - ["click", "读下一个词 ▶", {"n": 4, "gap": 0.5, "hold": 0.8}]
+      - ["click", "一口气读完", {"hold": 2}]
+      - ["poster"]
+      - ["click", "LSTM", {"hold": 0.5}]
+      - ["click", "一口气读完", {"hold": 2}]
