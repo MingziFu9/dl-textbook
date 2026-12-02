@@ -4,7 +4,7 @@
 - id: H1
   title: 练习题全对，一考试就砸了？
   tool: 反思自己的思考
-  duration: '4:08'
+  duration: '2:27'
   summary: 练习题全对、考试却砸了，从过拟合反思自己学习时的“死记硬背”。
   chapter: 4
   section: '4.2'
@@ -14,7 +14,7 @@
 - id: H2
   title: 准确率 60%，算好还是算差？
   tool: 基线对照
-  duration: '4:01'
+  duration: '2:20'
   summary: 同样 60% 的准确率，评价却完全不同：先看基线是多少。
   chapter: 5
   section: '5.5'
@@ -24,7 +24,7 @@
 - id: H3
   title: 涨了 0.6 个点，是真的涨了吗？
   tool: 改一处，记一笔
-  duration: '4:33'
+  duration: '2:30'
   summary: 什么都不改再跑一遍也会涨 0.6 个点，看清随机波动再下结论。
   chapter: 7
   section: '7.2'
@@ -34,7 +34,7 @@
 - id: H4
   title: 最准的那个模型，就是该选的那个吗？
   tool: 权衡表
-  duration: '4:07'
+  duration: '2:22'
   summary: 最准的方案不一定该选，用权衡表比较准确率、成本、速度和隐私。
   chapter: 8
   section: '8.2'
@@ -44,7 +44,7 @@
 - id: H5
   title: 图变好看了，是哪一个词起的作用？
   tool: 改一处，记一笔
-  duration: '4:05'
+  duration: '2:31'
   summary: 一口气改五处提示词，说不清是哪个起了作用：改一处，记一笔。
   chapter: 9
   section: '9.1'

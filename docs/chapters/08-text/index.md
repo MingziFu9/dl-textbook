@@ -153,7 +153,7 @@ class LSTMModel(nn.Module):
 !!! tip "数据不均衡时看什么"
     waimai_10k 中好评约占三分之一、差评约占三分之二。如果模型把所有评论都判为差评，准确率也有 66.6%。所以要同时看差评（或好评）的精确率和召回率。客服关心的是“差评别漏掉”，所以差评的召回率尤其重要。
 
-??? microvideo "思维工具微课｜最准的那个模型，就是该选的那个吗？　4 分 07 秒"
+??? microvideo "思维工具微课｜最准的那个模型，就是该选的那个吗？　2 分 22 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h4.jpg">
       <source src="../../assets/video/h4.mp4" type="video/mp4">

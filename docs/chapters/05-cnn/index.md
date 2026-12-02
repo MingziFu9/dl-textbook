@@ -258,13 +258,13 @@ for layer in cnn:
 
 训练 CNN 的代码和第 2 章训练全连接网络的五步**完全一样**：前向计算、算损失、梯度清零、反向传播、更新参数。唯一的区别是：全连接网络的第一层是 `nn.Flatten()`，图片一进来就摊平；CNN 则把 `Flatten` 放到卷积块之后。
 
-??? microvideo "思维工具微课｜准确率 60%，算好还是算差？　4 分 01 秒"
+??? microvideo "思维工具微课｜准确率 60%，算好还是算差？　2 分 20 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h2.jpg">
       <source src="../../assets/video/h2.mp4" type="video/mp4">
     </video>
 
-    **这一集的思维工具：基线对照。** 什么时候用：看到一个准确率。怎么用：瞎猜多少？人能做到多少？。局限：超过基线，不等于够用。
+    **这一集的思维工具：基线对照。** 什么时候用：看到一个准确率。怎么用：瞎猜多少？人能做到多少？局限：超过基线，不等于够用。
 
     **看完选两件做：**
 

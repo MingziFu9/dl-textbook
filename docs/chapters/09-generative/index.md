@@ -61,7 +61,7 @@ description: 判别模型与生成模型的区别；自编码器的压缩、还�
 
 “认得出”比“画得出”容易得多。认出一只猫，只要抓住几个关键特征；而画出一只猫，要把每个像素都安排得合情合理：毛发的纹理、眼睛的位置、光线的明暗，一处不对，看起来就很别扭。所以，生成模型的发展比[判别模型](../../appendix/glossary.md#g-判别模型 "给输入判断类别或数值的模型"){ .term }晚，也更难训练。
 
-??? microvideo "思维工具微课｜图变好看了，是哪一个词起的作用？　4 分 05 秒"
+??? microvideo "思维工具微课｜图变好看了，是哪一个词起的作用？　2 分 31 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h5.jpg">
       <source src="../../assets/video/h5.mp4" type="video/mp4">

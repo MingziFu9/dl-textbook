@@ -100,7 +100,7 @@ model.load_state_dict(saved["state_dict"])                # 先搭好同样结�
 
 `weights_only=True` 表示只读取数字和文字，不执行文件里可能藏着的代码。从网上下载别人的模型文件时，一定要这样读取，这是基本的安全习惯。
 
-??? microvideo "思维工具微课｜涨了 0.6 个点，是真的涨了吗？　4 分 33 秒"
+??? microvideo "思维工具微课｜涨了 0.6 个点，是真的涨了吗？　2 分 30 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h3.jpg">
       <source src="../../assets/video/h3.mp4" type="video/mp4">

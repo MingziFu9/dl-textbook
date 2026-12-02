@@ -114,7 +114,7 @@ description: 训练集、验证集、测试集各管什么；过拟合与欠拟�
 !!! tip "训练和验证差多少算过拟合"
     没有固定的标准。经验上，看两点：一是验证损失是否已经**开始上升**；二是训练和验证的准确率差距是否明显大于几个百分点。前者出现，就该考虑早停或正则化了。
 
-??? microvideo "思维工具微课｜练习题全对，一考试就砸了？　4 分 08 秒"
+??? microvideo "思维工具微课｜练习题全对，一考试就砸了？　2 分 27 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/h1.jpg">
       <source src="../../assets/video/h1.mp4" type="video/mp4">
